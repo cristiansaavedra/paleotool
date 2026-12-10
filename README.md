@@ -16,9 +16,9 @@ PaleoTool folds like a real multitool (think Leatherman), but every tool is one 
 
 ## How it started
 
-The original idea came from **[Teammate's name]**: *one tool with everything a young fossil hunter needs.* He drew the first blueprint and explained what it was for: you should be able to dig, brush, measure, look closer and pick up small fossils without carrying a whole bag of tools.
+The original idea came from **my son's teammate**: *one tool with everything a young fossil hunter needs.* He drew the first blueprint and explained what it was for: you should be able to dig, brush, measure, look closer and pick up small fossils without carrying a whole bag of tools.
 
-Then **[Son's name]** and his dad took that blueprint and turned it into a real object. They used **Claude AI** as an assistant. It made mistakes, and they fixed them together, try after try. It also checked on the computer that nothing crashed and every part stopped where it should (end-stop test). Both kids developed the idea together, and the decisions came from them: which 11 tools, a ruler that starts at 0 at the end, a magnifier that hides inside the handle, a brush that looks real, and the T-rex logo.
+Then **my son** and his dad took that blueprint and turned it into a real object. They used **Claude AI** as an assistant. It made mistakes, and they fixed them together, try after try. It also checked on the computer that nothing crashed and every part stopped where it should (end-stop test). Both kids developed the idea together, and the decisions came from them: which 11 tools, a ruler that starts at 0 at the end, a magnifier that hides inside the handle, a brush that looks real, and the T-rex logo.
 
 ## How it became real
 
@@ -79,15 +79,15 @@ After all those tries, these were the biggest lessons:
 
 ## Credits
 
-- **Original idea, blueprint and purpose:** [Teammate's name]
-- **Idea developed by:** [Teammate's name] and [Son's name]
-- **Prototype, building and testing:** [Son's name], with his dad
-- **Final test:** [Teammate's name] and [Son's name]
+- **Original idea, blueprint and purpose:** my son's teammate
+- **Idea developed by:** both kids
+- **Prototype, building and testing:** my son, with his dad
+- **Final test:** both kids
 - **Design assistant:** Claude AI (Anthropic). We guided it and fixed its mistakes.
 
 ## License
 
-PaleoTool © 2026 [Teammate's name], [Son's name] and [Dad's name].
+PaleoTool © 2026 the PaleoTool team: two kids and a dad.
 
 This project is licensed under **Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)**.
 
